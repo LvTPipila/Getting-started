@@ -28,7 +28,7 @@ typedef uint32  Adc_GroupType;
  * (raw, without scaling, alignment according to configuration).
  * Read section 8.2.4 for implementation requirements.
  */
-typedef int16   Adc_ValueGroupType;
+typedef uint16   Adc_ValueGroupType;
 
 /* Type of clock prescaler factor. */
 typedef uint8   Adc_PrescaleType;
@@ -61,7 +61,7 @@ typedef enum
 {
     ADC_CONV_MODE_ONESHOT = 0x00,
     ADC_CONV_MODE_CONTINUOUS = 0x01
-}Adc_TriggerSourceType;
+}Adc_GroupConvModeType;
 
 /* Priority level of the channel. Lowest priority is 0. */
 typedef uint8   Adc_GroupPriorityType;
